@@ -1,0 +1,21 @@
+
+> tinylink@0.1.0 dev
+> dotenv -e .env -- next dev
+
+   ▲ Next.js 16.0.3 (Turbopack)
+   - Local:         http://localhost:3000
+   - Network:       http://192.168.1.33:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ GET /healthz 200 in 471ms (compile: 444ms, render: 27ms)
+ POST /api/links 400 in 550ms (compile: 518ms, render: 32ms)
+prisma:query SELECT "public"."Link"."id", "public"."Link"."code", "public"."Link"."targetUrl", "public"."Link"."totalClicks", "public"."Link"."lastClickedAt", "public"."Link"."createdAt", "public"."Link"."updatedAt" FROM "public"."Link" WHERE 1=1 ORDER BY "public"."Link"."createdAt" DESC OFFSET $1
+ GET /api/links 200 in 2.4s (compile: 4ms, render: 2.4s)
+ POST /api/links/click 405 in 1194ms (compile: 1180ms, render: 15ms)
+prisma:query SELECT "public"."Link"."id", "public"."Link"."code", "public"."Link"."targetUrl", "public"."Link"."totalClicks", "public"."Link"."lastClickedAt", "public"."Link"."createdAt", "public"."Link"."updatedAt" FROM "public"."Link" WHERE 1=1 ORDER BY "public"."Link"."createdAt" DESC OFFSET $1
+ GET /api/links 200 in 248ms (compile: 4ms, render: 244ms)
+ DELETE /api/links 405 in 8ms (compile: 3ms, render: 5ms)
+prisma:query SELECT "public"."Link"."id", "public"."Link"."code", "public"."Link"."targetUrl", "public"."Link"."totalClicks", "public"."Link"."lastClickedAt", "public"."Link"."createdAt", "public"."Link"."updatedAt" FROM "public"."Link" WHERE 1=1 ORDER BY "public"."Link"."createdAt" DESC OFFSET $1
+ GET /api/links 200 in 243ms (compile: 3ms, render: 240ms)
